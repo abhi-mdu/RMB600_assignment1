@@ -111,21 +111,22 @@ Notes on running in Octave
 
 Below are example images created for the demo and included with this submission. Files are in the `frames/` subfolder.
 
+
 Basic demo image:
 
-<img src="frames/basic_demo.png" alt="Basic demo" style="width:60%; display:block; margin: 10px auto;" />
+![Basic demo image](frames/basic_demo.png){width=60%}
 
 Animation sample frame:
 
-<img src="frames/anim_frame_020.png" alt="Animation sample" style="width:60%; display:block; margin: 10px auto;" />
+![Animation sample frame](frames/anim_frame_020.png){width=60%}
 
 Move-along-line sample frame:
 
-<img src="frames/line_frame_020.png" alt="Line sample" style="width:60%; display:block; margin: 10px auto;" />
+![Move-along-line sample frame](frames/line_frame_020.png){width=60%}
 
 Animated GIF (animation):
 
-<img src="frames/animation.gif" alt="Animation GIF" style="width:60%; display:block; margin: 10px auto;" />
+![Animation GIF](frames/animation.gif){width=60%}
 
 ## Questions answered
 
@@ -139,10 +140,9 @@ This report documents the implementation and demonstrates answers to the assignm
   - Implemented in: `plotFrame.m` and used throughout the demos.
   - Demonstration image:
 
-  <div style="text-align:center">
-  <img src="frames/basic_demo.png" alt="Basic demo" style="width:60%; display:block; margin: 10px auto;" />
-  <p><em>Figure: Basic robot diagram showing local frames and link geometry (see `basic_demo.png`).</em></p>
-  </div>
+  ![Figure: Basic robot diagram showing local frames and link geometry](frames/basic_demo.png){width=60%}
+
+  *Figure: Basic robot diagram showing local frames and link geometry (see `basic_demo.png`).*
 
 - Basic: plot a 2D robot with at least three links.
   - Implemented in: `plotRobotNLinks.m` and `demo_basic.m`.
@@ -152,10 +152,9 @@ This report documents the implementation and demonstrates answers to the assignm
   - Implemented in: `animate_joints.m`.
   - Representative animation frame:
 
-  <div style="text-align:center">
-  <img src="frames/anim_frame_020.png" alt="Animation sample" style="width:60%; display:block; margin: 10px auto;" />
-  <p><em>Figure: Animation sample frame from the joint-space animation (`anim_frame_020.png`).</em></p>
-  </div>
+  ![Figure: Animation sample frame from the joint-space animation](frames/anim_frame_020.png){width=60%}
+
+  *Figure: Animation sample frame from the joint-space animation (`anim_frame_020.png`).*
 
 - Advanced: generalize the robot plotting to N links.
   - Implemented in: `plotRobotNLinks.m` (supports arbitrary link counts via input arrays of link lengths and joint angles).
@@ -164,10 +163,9 @@ This report documents the implementation and demonstrates answers to the assignm
   - Implemented in: `move_along_line.m` (numerical IK per target point using unconstrained optimization).
   - Representative frame:
 
-  <div style="text-align:center">
-  <img src="frames/line_frame_020.png" alt="Line sample" style="width:60%; display:block; margin: 10px auto;" />
-  <p><em>Figure: Move-along-line sample (`line_frame_020.png`) showing the end-effector following a straight target path.</em></p>
-  </div>
+  ![Figure: Move-along-line sample showing the end-effector following a straight target path](frames/line_frame_020.png){width=60%}
+
+  *Figure: Move-along-line sample (`line_frame_020.png`) showing the end-effector following a straight target path.*
 
 All images referenced above are located in the `frames/` subfolder and are embedded in this document.
 

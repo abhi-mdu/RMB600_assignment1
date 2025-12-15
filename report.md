@@ -127,17 +127,48 @@ Animated GIF (animation):
 
 <img src="frames/animation.gif" alt="Animation GIF" style="width:60%; display:block; margin: 10px auto;" />
 
-## Next steps
+## Questions answered
 
-Available next steps:
-- Generate a PDF of this report from `report.md` using Pandoc (requires a LaTeX engine):
+This report documents the implementation and demonstrates answers to the assignment questions below. Each item lists the implemented artifact and a representative image present in the `frames/` folder.
 
-```bash
-cd assignment1
-pandoc report.md -o report_final.pdf --pdf-engine=pdflatex
-```
+- Basic: create a function to return a 3x3 homogeneous transform for translation (a,b) and rotation w.
+  - Implemented in: `transform2d.m`.
+  - Demonstration: shown in the robot diagrams below (frame origins and local axes use the transforms).
 
-- Implement an improved IK solver (analytical for 2/3-link, or a Jacobian-based iterative solver with joint limits).
-- Create a short recorded GIF/video of the demo by running the animation scripts, saving frames to `frames/`, and assembling them into a GIF.
+- Basic: plot 2D frames.
+  - Implemented in: `plotFrame.m` and used throughout the demos.
+  - Demonstration image:
+
+  <div style="text-align:center">
+  <img src="frames/basic_demo.png" alt="Basic demo" style="width:60%; display:block; margin: 10px auto;" />
+  <p><em>Figure: Basic robot diagram showing local frames and link geometry (see `basic_demo.png`).</em></p>
+  </div>
+
+- Basic: plot a 2D robot with at least three links.
+  - Implemented in: `plotRobotNLinks.m` and `demo_basic.m`.
+  - Demonstration: included in `basic_demo.png` above and in the animation frames.
+
+- Advanced: animate robot by moving joints.
+  - Implemented in: `animate_joints.m`.
+  - Representative animation frame:
+
+  <div style="text-align:center">
+  <img src="frames/anim_frame_020.png" alt="Animation sample" style="width:60%; display:block; margin: 10px auto;" />
+  <p><em>Figure: Animation sample frame from the joint-space animation (`anim_frame_020.png`).</em></p>
+  </div>
+
+- Advanced: generalize the robot plotting to N links.
+  - Implemented in: `plotRobotNLinks.m` (supports arbitrary link counts via input arrays of link lengths and joint angles).
+
+- Advanced: move the robot end-effector along a straight line.
+  - Implemented in: `move_along_line.m` (numerical IK per target point using unconstrained optimization).
+  - Representative frame:
+
+  <div style="text-align:center">
+  <img src="frames/line_frame_020.png" alt="Line sample" style="width:60%; display:block; margin: 10px auto;" />
+  <p><em>Figure: Move-along-line sample (`line_frame_020.png`) showing the end-effector following a straight target path.</em></p>
+  </div>
+
+All images referenced above are located in the `frames/` subfolder and are embedded in this document.
 
 
